@@ -58,10 +58,10 @@ Some queries required **manual review**, highlighting real-world limitations of 
 
 ## 🧠 Key Learnings
 
-- Genie does not learn from ground truth; it is used only for evaluation
+- Iterative Benchmarking: Learned that high accuracy is an iterative process.
 - One-to-many relationships require explicit semantic guidance
-- Benchmark accuracy depends on structural result matching, not conceptual correctness
-- Accepting partial automation (manual review) is often the correct design choice
+- Semantic Knowledge Engineering; SQL Expressions over Prompts, I discovered that structured SQL Expressions & query are more reliable than natural language instructions for complex business logic (e.g., standardizing how "Senior" roles or "Data Analyst" positions are filtered).
+- Relational Logic vs. String Searching: Solved complex relational division problems—such as identifying jobs with both Python and SQL—by teaching the model to use GROUP BY and HAVING COUNT logic across multiple rows rather than searching for both in a single record.
 
 ---
 
